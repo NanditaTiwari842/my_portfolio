@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nandita Tiwari — CSE Student & Web Developer</title>
+<meta name="description" content="Portfolio of Nandita Tiwari, Computer Science Engineering student and aspiring web developer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- progress thread -->
+<div class="progress-thread" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a href="#top" class="nav-logo">NT<span class="cursor-blink">_</span></a>
+  <nav class="nav-links">
+    <a href="#about">about</a>
+    <a href="#skills">skills</a>
+    <a href="#projects">projects</a>
+    <a href="#education">education</a>
+    <a href="#certifications">objective</a>
+    <a href="#contact">contact</a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-split">
+    <div class="hero-text">
+      <p class="hero-greet">Hi, my name is <span class="accent-pink">Nandita</span></p>
+      <h1 class="hero-title">and I am an aspiring<br><span class="typed-wrap"><span class="accent-violet" id="typedRole"></span><span class="type-cursor">|</span></span></h1>
+      <p class="hero-sub">Computer Science Engineering student who loves turning a blank page into something that actually works in a browser.</p>
+      <div class="hero-cta">
+        <a href="resume.pdf" download="Nandita_Tiwari_Resume.pdf" class="btn btn-primary">Download Resume</a>
+        <a href="https://github.com/NanditaTiwari842" target="_blank" rel="noopener" class="btn btn-ghost">Visit Github</a>
+      </div>
+    </div>
+    <div class="hero-illustration">
+      <svg viewBox="0 0 420 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <!-- floating code bracket -->
+        <text x="230" y="70" font-family="JetBrains Mono, monospace" font-size="52" font-weight="700" fill="var(--teal)" opacity="0.9">&lt;/&gt;</text>
+
+        <!-- desk -->
+        <rect x="70" y="270" width="240" height="10" rx="3" fill="var(--violet)"/>
+        <rect x="90" y="280" width="8" height="70" fill="var(--violet)"/>
+        <rect x="280" y="280" width="8" height="70" fill="var(--violet)"/>
+
+        <!-- monitor -->
+        <rect x="150" y="190" width="110" height="78" rx="6" fill="#2A2147" stroke="var(--teal)" stroke-width="2"/>
+        <rect x="160" y="200" width="90" height="58" rx="2" fill="#1F1530"/>
+        <rect x="168" y="208" width="40" height="4" rx="2" fill="var(--signal)"/>
+        <rect x="168" y="218" width="60" height="4" rx="2" fill="var(--teal)"/>
+        <rect x="168" y="228" width="30" height="4" rx="2" fill="var(--amber)"/>
+        <rect x="168" y="238" width="50" height="4" rx="2" fill="var(--violet)"/>
+        <rect x="196" y="268" width="18" height="14" fill="#2A2147"/>
+        <rect x="180" y="282" width="50" height="6" rx="3" fill="#2A2147"/>
+
+        <!-- chair -->
+        <circle cx="120" cy="260" r="6" fill="var(--amber)"/>
+        <rect x="110" y="264" width="20" height="40" rx="4" fill="#2A2147" stroke="var(--violet)" stroke-width="1.5"/>
+        <rect x="108" y="300" width="4" height="30" fill="var(--violet)"/>
+        <rect x="128" y="300" width="4" height="30" fill="var(--violet)"/>
+
+        <!-- person (simple) -->
+        <circle cx="120" cy="225" r="16" fill="#FFD9B3"/>
+        <path d="M104 225 q16 -22 32 0" fill="#3A2C5C"/>
+        <rect x="104" y="240" width="32" height="38" rx="14" fill="var(--signal)"/>
+        <rect x="92" y="248" width="16" height="8" rx="4" fill="#FFD9B3"/>
+        <rect x="132" y="248" width="16" height="8" rx="4" fill="#FFD9B3"/>
+
+        <!-- plant -->
+        <rect x="320" y="300" width="26" height="30" rx="4" fill="var(--violet)"/>
+        <circle cx="325" cy="290" r="14" fill="var(--teal)"/>
+        <circle cx="338" cy="282" r="12" fill="var(--teal)"/>
+        <circle cx="333" cy="298" r="10" fill="var(--teal)"/>
+
+        <!-- floating dots -->
+        <circle cx="60" cy="100" r="5" fill="var(--signal)" opacity="0.7"/>
+        <circle cx="350" cy="150" r="7" fill="var(--amber)" opacity="0.7"/>
+        <circle cx="320" cy="60" r="4" fill="var(--teal)" opacity="0.7"/>
+      </svg>
+    </div>
+  </div>
+  <a href="#about" class="scroll-hint" aria-label="Scroll to about">
+    <span>scroll</span>
+    <svg width="14" height="20" viewBox="0 0 14 20"><path d="M1 1l6 6 6-6M7 1v18" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+  </a>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <p class="eyebrow"><!--// 01 — about--></p>
+  <div class="about-grid">
+    <div class="about-text">
+      <h2 class="section-title">A bit about<br>how I think.</h2>
+      <p>I'm Nandita, a Computer Science Engineering student at Buddha Institute of Technology with a strong foundation in HTML, CSS, and JavaScript. I'm eager to build responsive, user-friendly websites while constantly sharpening my practical skills.</p>
+      <p>I enjoy turning a blank page into something that actually works in a browser — and I'm always looking for the next project to learn something new from.</p>
+      <div class="about-meta">
+        <div><span class="meta-label">based in</span><span class="meta-value">Gorakhpur, Uttar Pradesh</span></div>
+        <div><span class="meta-label">studying</span><span class="meta-value">B.Tech CSE, 2nd Year</span></div>
+        <div><span class="meta-label">currently</span><span class="meta-value">open to internships</span></div>
+      </div>
+    </div>
+    <div class="about-card">
+      <div class="stat-block">
+        <span class="stat-num" data-target="1">0</span>
+        <span class="stat-label">projects shipped</span>
+      </div>
+      <div class="stat-block">
+        <span class="stat-num" data-target="2">0</span>
+        <span class="stat-label">languages spoken</span>
+      </div>
+      <div class="stat-block">
+        <span class="stat-num" data-target="78">0</span>
+        <span class="stat-label">% in B.Tech so far</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section" id="skills">
+  <p class="eyebrow"><!--// 02 — skills--></p>
+  <h2 class="section-title">Tools I reach for.</h2>
+  <div class="skills-grid">
+    <div class="skill-group">
+      <h3>Web Development</h3>
+      <ul class="skill-list">
+        <li><span>HTML</span><div class="bar"><div style="width:85%"></div></div></li>
+        <li><span>CSS</span><div class="bar"><div style="width:80%"></div></div></li>
+        <li><span>JavaScript</span><div class="bar"><div style="width:65%"></div></div></li>
+      </ul>
+    </div>
+    <div class="skill-group">
+      <h3>Programming Languages</h3>
+      <ul class="skill-list">
+        <li><span>C Language</span><div class="bar"><div style="width:70%"></div></div></li>
+        <li><span>Python</span><div class="bar"><div style="width:65%"></div></div></li>
+      </ul>
+    </div>
+    <!--<div class="skill-group">
+      <h3>Database & Backend</h3>
+      <ul class="skill-list">
+        <li><span>MySQL</span><div class="bar"><div style="width:60%"></div></div></li>
+        <li><span>PHP</span><div class="bar"><div style="width:55%"></div></div></li>
+      </ul>
+    </div>-->
+    <div class="skill-group">
+      <h3>Other Skills</h3>
+      <ul class="skill-list">
+        <li><span>Communication</span><div class="bar"><div style="width:80%"></div></div></li>
+        <li><span>Hindi & English</span><div class="bar"><div style="width:90%"></div></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+  <p class="eyebrow"><!--// 03 — projects--></p>
+  <h2 class="section-title">Things I've built.</h2>
+  <div class="projects-grid" id="projectsGrid">
+
+    <article class="project-card" data-tags="web">
+      <div class="project-num">01</div>
+      <h3>Bookmark Landing Page</h3>
+      <p>A clean and responsive bookmark landing page designed to showcase bookmarking features with a modern user interface.</p>
+      <div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span></div>
+      <div class="project-links">
+        <a href="https://bookmarkpag.netlify.app/" target="_blank" rel="noopener">live demo →</a>
+        <a href="https://github.com/NanditaTiwari842/Thiranex_internship" target="_blank" rel="noopener">github →</a>
+      </div>
+    </article>
+
+    <article class="project-card" data-tags="web">
+      <div class="project-num">02</div>
+      <h3>Weather API App</h3>
+      <p>A weather application that fetches real-time weather information for any city using the OpenWeather API.</p>
+      <div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">OpenWeather API</span></div>
+      <div class="project-links">
+        <a href="https://weatherapipage.netlify.app/" target="_blank" rel="noopener">live demo →</a>
+        <a href="https://github.com/NanditaTiwari842/weather_api-_project" target="_blank" rel="noopener">github →</a>
+      </div>
+    </article>
+
+    <article class="project-card" data-tags="web">
+      <div class="project-num">03</div>
+      <h3>Simple Calculator</h3>
+      <p>A simple calculator that performs basic arithmetic operations with an interactive and user-friendly interface.</p>
+      <div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+      <div class="project-links">
+        <a href="https://simplecalcci.netlify.app/" target="_blank" rel="noopener">live demo →</a>
+        <a href="https://github.com/NanditaTiwari842/Simple-Calculator" target="_blank" rel="noopener">github →</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="section" id="education">
+  <p class="eyebrow"><!--// 04 — education--></p>
+  <h2 class="section-title">Academic timeline.</h2>
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <span class="timeline-year">2024 — Present</span>
+        <h3>B.Tech, Computer Science & Engineering</h3>
+        <p>Buddha Institute of Technology &nbsp;·&nbsp; 78% (1st & 2nd year, pursuing)</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <span class="timeline-year">12th</span>
+        <h3>Senior Secondary (XII)</h3>
+        <p>Saraswati Vidya Mandir Balika Inter College &nbsp;·&nbsp; 77%</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <span class="timeline-year">10th</span>
+        <h3>Secondary (X)</h3>
+        <p>Saraswati Vidya Mandir Balika Inter College &nbsp;·&nbsp; 85%</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAREER OBJECTIVE -->
+<section class="section" id="certifications">
+  <p class="eyebrow"><!--// 05 — career objective--></p>
+  <h2 class="section-title">What I'm working<br>towards.</h2>
+  <div class="cert-grid">
+    <div class="cert-card">
+      <h3>Aspiring Web Developer</h3>
+      <p class="cert-issuer">Building a foundation in HTML, CSS & JavaScript</p>
+    </div>
+    <div class="cert-card">
+      <h3>Eager to Learn</h3>
+      <p class="cert-issuer">Focused on responsive, user-friendly websites</p>
+    </div>
+    <div class="cert-card">
+      <h3>Work Status</h3>
+      <p class="cert-issuer">Fresher · open to internships & entry-level roles</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section section-contact" id="contact">
+  <p class="eyebrow"><!--// 06 — contact--></p>
+  <h2 class="section-title">Let's build<br>something.</h2>
+  <p class="contact-sub">Open to internships, freelance work, or just talking about an interesting problem.</p>
+
+  <form class="contact-form" id="contactForm">
+    <div class="form-row">
+      <div class="form-field">
+        <label for="name">name</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+      <div class="form-field">
+        <label for="email">email</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+    </div>
+    <div class="form-field">
+      <label for="message">message</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+    </div>
+    <button type="submit" class="btn btn-primary">send message →</button>
+    <p class="form-status" id="formStatus" role="status"></p>
+  </form>
+
+  <div class="contact-links">
+    <a href="mailto:rt8355816@gmail.com">rt8355816@gmail.com</a>
+    <a href="tel:+918429297902">+91 8429297902</a>
+    <a href="https://github.com/NanditaTiwari842" target="_blank" rel="noopener">github.com/NanditaTiwari842</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>built with html, css & js — © 2026 Nandita Tiwari</p>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
